@@ -1,0 +1,65 @@
+{
+    "status": "success",
+    "lastUpdated": "2024-10-03T12:00:00Z",
+    "handoverdetails": {
+        "platforms": [
+            {
+                "tasks": [
+                    {
+                        "task name": "Set up Flask environment",
+                        "Status": "Completed",
+                    }
+                ],
+                "metrics": [
+                    {
+                        "Assignment Group": "Backend",
+                        "New":"",
+                        "From Previous Shift"  : "0",
+                        "Resolved" : "5",
+                    }
+                ],
+                "upcoming tasks": [
+                    {
+                        "Notes": "Implement user authentication",
+                        "planned Date": "2024-10-05",
+                        "Task Name": "User Auth"
+                    }
+                ],
+                "name": "PO - Card Product",
+                "Actio Items": [
+                    {
+                        "Content": "Review code for security vulnerabilities",
+                        "status":"Actionable"
+                    }
+                ]
+
+            },
+            {
+                "tasks": [],
+                "metrics": [],
+                "upcoming tasks": [],
+                "name": "PO - School Product",
+                "Action Items": []
+
+            },
+            {
+                "tasks": [],
+                "metrics": [],
+                "upcoming tasks": [],
+                "name": "Robi-OPS",
+                "Action Items": []
+
+            }
+        ],
+        "nextOnCall":"sumedhshinde",
+        "shiftname":"ShiftA",
+        "catchUpAttendees":[
+            "sumedhshinde",
+            "anandkumar",
+            "santoshkumar"
+        ],
+        "uid":"12345",
+        "nextshiftpoc": "anandkumar",
+        "lastUpdatedTime": "2024-10-03T12:00:00Z",
+    }
+}

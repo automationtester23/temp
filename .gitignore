@@ -1,0 +1,4 @@
+sakai-react/
+handover-fe/node_modules/
+handover-fe/.next/
+.DS_Store
